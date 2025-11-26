@@ -13,7 +13,7 @@ The interrupt should be executed **before using** the graphics library.
      2. Address to store the position of the allocated block.
      3. Label to jump to if memory allocation fails.
    - **Usage**: `initViewport 320*200, viewport_allocated_block_pos, AllocationFailed`
-     - `viewport_allocated_block_pos` is a *word*
+     - `viewport_allocated_block_pos` is a *word variable*
      - `AllocationFailed` is a *label*
 
 ---
@@ -24,7 +24,7 @@ The interrupt should be executed **before using** the graphics library.
      1. Address where the position of the allocated block is stored.
      2. Label to jump to if memory deallocation fails.
    - **Usage**: `deallocationViewport viewport_allocated_block_pos, DeallocationFailed`
-     - `viewport_allocated_block_pos` is a *word*
+     - `viewport_allocated_block_pos` is a *word variable*
      - `DeallocationFailed` is a *label*
 
 ---
@@ -43,7 +43,7 @@ The interrupt should be executed **before using** the graphics library.
      1. Address where the position of the allocated block is stored.
      2. Screen's size in bytes (e.g., `SCREEN_HEIGHT * SCREEN_WIDTH`).
    - **Usage**: `displayViewport viewport_allocated_block_pos, 320*200`
-     - `viewport_allocated_block_pos` is a *word*
+     - `viewport_allocated_block_pos` is a *word variable*
 
 ---
 
@@ -54,5 +54,5 @@ The interrupt should be executed **before using** the graphics library.
      2. Color's hexadecimal code.
      3. Screen's size in bytes (e.g: `SCREEN_HEIGHT * SCREEN_WIDTH`).
    - **Usage**: `clearViewport viewport_allocated_block_pos, 0x00, 320*200`
-     - `viewport_allocated_block_pos` is a *word*
-     - `0x00` is *black*
+     - `viewport_allocated_block_pos` is a *word variable*
+     - `0x00` is *color black in hexadecimal*
