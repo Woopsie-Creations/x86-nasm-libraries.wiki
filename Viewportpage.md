@@ -6,9 +6,7 @@ It includes functionality for **memory allocation, deallocation, and rendering**
 The macros are designed to deal with video memory of the `INT 13h - AH = 13h`. 
 The interrupt should be executed **before using** the graphics library.
 
-## Content
-
-1. **`initViewport`**
+## 1. `initViewport`
    - Initializes the viewport by allocating a memory block.
    - **Arguments**:
      1. Resolution's size in bytes (e.g: 320 * 200 is the default resolution size of DOSBox).
@@ -20,7 +18,7 @@ The interrupt should be executed **before using** the graphics library.
 
 ---
 
-2. **`deallocationViewport`**
+## 2. `deallocationViewport`
    - Deallocates the memory block used for the viewport.
    - **Arguments**:
      1. Address where the position of the allocated block is stored.
@@ -31,14 +29,14 @@ The interrupt should be executed **before using** the graphics library.
 
 ---
 
-3. **`displayPixelBlock`** -- *can be used, but not necessary for a viewport use*
+## 3. `displayPixelBlock` -- *can be used, but not necessary for a viewport use*
    - Displays a block of the viewport on the screen.
    - **Arguments**:
      1. Address where the position of the allocated block is stored.
 
 ---
 
-4. **`displayViewport`**
+## 4. `displayViewport`
    - Displays the entire viewport on the screen by splitting the task into multiple blocks.
    - **Arguments**:
      1. Address where the position of the allocated block is stored.
@@ -48,7 +46,7 @@ The interrupt should be executed **before using** the graphics library.
 
 ---
 
-5. **`clearViewport`**
+## 5. `clearViewport`
    - Clears the viewport by setting all pixels to a color.
    - **Arguments**:
      1. Address where the position of the allocated block is stored.
