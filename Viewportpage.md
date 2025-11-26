@@ -29,7 +29,8 @@ The interrupt should be executed **before using** the graphics library.
 
 ---
 
-## 3. `displayPixelBlock` -- *can be used, but not necessary for a viewport use*
+## 3. `displayPixelBlock` 
+-- *can be used, but not necessary for a viewport use* --
    - Displays a block of the viewport on the screen.
    - **Arguments**:
      1. Address where the position of the allocated block is stored.
