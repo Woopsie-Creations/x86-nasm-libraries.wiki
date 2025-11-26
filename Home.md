@@ -13,8 +13,3 @@ All of the code has been developed to be executed through **DOS environment**, t
 
 - **Assembler**: NASM (Netwide Assembler)
 - **Environment**: DOS environment with access to video memory (Real mode) (e.g., DOSBox or a similar emulator for testing).
-
-## Libraries
-
-[**Viewport**](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Viewportpage)
-[**Display**](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Displaypage)
