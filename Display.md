@@ -1,4 +1,4 @@
-# `display.asm`
+# `Graphics/display.asm`
 
 The `display.asm` file is a library that provides macros to **display sprites on a viewport** in memory. Keep in mind that **it renders using the** [**viewport** library](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Viewport).
 
