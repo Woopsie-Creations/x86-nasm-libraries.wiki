@@ -12,4 +12,5 @@ All of the code has been developed to be executed through **DOS environment**, t
 ## Requirements
 
 - **Assembler**: NASM (Netwide Assembler)
-- **Environment**: DOS environment with access to video memory (Real mode) (e.g., DOSBox or a similar emulator for testing).
+- **Environment**: DOS environment with access to video memory (Real mode) (e.g., DOSBox or a similar emulator for testing)
+- When executing your .COM program on DOSBox, use the **loadhigh keyword** like this: `loadhigh TEST.COM`
