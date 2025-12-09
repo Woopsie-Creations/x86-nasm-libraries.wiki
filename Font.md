@@ -1,6 +1,6 @@
 # `UI/font.asm`
 
-The `font.asm` file is a library that provides alphanumeric characters as sprite variables to be **displayed on a viewport** in memory. Keep in mind that **it renders using the** [**viewport** library](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Viewport) and the** [**display** library](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Display).
+The `font.asm` file is a library that provides alphanumeric characters as sprite variables to be **displayed on a viewport** in memory. Keep in mind that **it renders using** the [**viewport** library](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Viewport) and the [**display** library](https://github.com/Woopsie-Creations/x86-nasm-libraries/wiki/Display).
 
 The sprites are designed to be rendered on video memory of the `INT 13h - AH = 13h`. The interrupt should be executed **before using** the graphics library.
 
