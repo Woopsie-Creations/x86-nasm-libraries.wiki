@@ -26,7 +26,7 @@ The sprites are designed to be rendered on video memory of the `INT 13h - AH = 1
 
 ## 4. Special characters
    - Special characters and symbols' sprites which are basically none of the above.
-   - Named like the special character, with the prefix 'font'.
+   - Named like the special character (mostly), with the prefix 'font'.
    - Special characters: 
       - Space (` `), sprite name: `fontSpace`
       - Dash (`-`), sprite name: `fontDash`
