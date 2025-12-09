@@ -11,26 +11,33 @@ The sprites are designed to be rendered on video memory of the `INT 13h - AH = 1
 
 ---
 
-## 2. `Letters`
+## 2. Letters
    - Letters' sprites from A to Z.
    - Named exactly like the letter in CAPS: `Letter A's sprite is 'A'`
       - You can then make a text variable like this: `text dw H,E,L,L,O`
 
 ---
 
-## 3. `Numbers`
+## 3. Numbers
    - Numbers' sprites from 0 to 9.
    - Named like the number, with the prefix 'font': `Number 3's sprite is 'font3'`
 
 ---
 
-## 4. `Special characters`
-   - Special characters' sprites which are basically none of the above.
+## 4. Special characters
+   - Special characters and symbols' sprites which are basically none of the above.
    - Named like the special character (mostly), with the prefix 'font'.
    - Special characters: 
-      - Space, sprite name: `space`
-      - Space, sprite name: `space`
-      - Space, sprite name: `space`
-      - Space, sprite name: `space`
+      - Space (` `), sprite name: `space`
+      - Dash (`-`), sprite name: `fontDash`
+      - Underscore (`_`), sprite name: `fontUnderS`
+      - Slash (`/`), sprite name: `fontSlash`
+      - Back Slash (`\`), sprite name: `fontBSlash`
+      - Column (`:`), sprite name: `fontColumn`
+      - Dot (`.`), sprite name: `fontDot`
+      - Comma (`,`), sprite name: `fontComma`
+      - Semicolon (`;`), sprite name: `fontSemi`
+      - Exclamation Mark (`!`), sprite name: `fontExclMark`
+      - Question Mark (`?`), sprite name: `fontQuestMark`
 
 ---
