@@ -7,7 +7,7 @@ The sprites are designed to be rendered on video memory of the `INT 13h - AH = 1
 ## 1. `FONT_WIDTH & FONT_HEIGHT`
    - The dimensions of the alphanumeric sprites.
    - Values: **5**. 
-      - You can change its values in local if you want, though, you'll need to update all the sprites in `font.asm`.
+      - You can change its values locally if you want, though, you'll need to update all the sprites in `font.asm`.
 
 ---
 
@@ -26,9 +26,9 @@ The sprites are designed to be rendered on video memory of the `INT 13h - AH = 1
 
 ## 4. Special characters
    - Special characters and symbols' sprites which are basically none of the above.
-   - Named like the special character (mostly), with the prefix 'font'.
+   - Named like the special character, with the prefix 'font'.
    - Special characters: 
-      - Space (` `), sprite name: `space`
+      - Space (` `), sprite name: `fontSpace`
       - Dash (`-`), sprite name: `fontDash`
       - Underscore (`_`), sprite name: `fontUnderS`
       - Slash (`/`), sprite name: `fontSlash`
